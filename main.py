@@ -4,6 +4,7 @@
 One line, in the phone's own voice, to /output/entry.txt.
 Standard library only; no network, no secrets, no input files.
 """
+# The joke lands because the phone sounds more exhausted than its owner.
 import os
 
 ENTRY = (
